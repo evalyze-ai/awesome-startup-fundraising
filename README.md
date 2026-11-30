@@ -47,8 +47,6 @@ Tools that help you build, structure, or analyse pitch decks.
 
 - [**Plus AI**](https://plusai.com/) → AI assistant for creating and editing presentations in PowerPoint and Google Slides.
 
-- [**RaiseRoom**](https://www.raise-room.com/) → Rates existing pitch decks chapter by chapter and helps founders assess investor readiness before outreach.
-
 - [**Slidebean**](https://slidebean.com/) → Pitch deck design and analytics platform with templates and investor-focused guidance.
 
 **Guides:**
@@ -78,7 +76,7 @@ Platforms for finding, qualifying, and prioritising investors.
 - [**OpenVC**](https://www.openvc.app/) → Free investor directory with filters for stage, geography, and thesis, plus an open submission format.
 
 - [**PitchBook**](https://pitchbook.com/) → Private-markets data platform covering VC, PE, and M&A transactions.
-
+- [**RaiseRoom**](https://www.raise-room.com/) → Free investor readiness check that shows how ready your startup is to raise and names five fitting investors from 2,800+.
 - [**Signal (NFX)**](https://signal.nfx.com/) → Free investor network for finding investors by stage and sector and mapping warm intro paths.
 
 - [**Tracxn**](https://tracxn.com/) → Private company database tracking startups, funding rounds, investors, and sectors, with a free Lite plan.
