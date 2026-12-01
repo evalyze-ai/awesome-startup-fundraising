@@ -197,6 +197,8 @@ Tools for keeping investors informed and your ownership records clean.
 
 - [**Cake Equity**](https://www.cakeequity.com/) → Cap table and equity management for startups, including SAFE tracking and option grants.
 
+- [**CapSheet**](https://capsheet.hanzilla.co/) → Browser-local cap table, stacked YC Post-Money SAFE dilution, option pool shuffle, and liquidation waterfall calculator with an MIT CLI.
+
 - [**Carta**](https://carta.com/) → Cap table and equity management, with a free plan for early-stage companies.
 
 - [**Visible**](https://visible.vc/) → Investor update emails, fundraising pipelines, deck sharing, and data rooms, with a free Starter plan.
