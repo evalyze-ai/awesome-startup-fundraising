@@ -79,6 +79,8 @@ Platforms for finding, qualifying, and prioritising investors.
 
 - [**Signal (NFX)**](https://signal.nfx.com/) → Free investor network for finding investors by stage and sector and mapping warm intro paths.
 
+- [**StartupSeeker**](https://startup-seeker.com/vc-database) → Free investor database for finding firms by sector and geography and checking their portfolio companies.
+
 - [**Tracxn**](https://tracxn.com/) → Private company database tracking startups, funding rounds, investors, and sectors, with a free Lite plan.
 
 - [**vcfirmsdirectory.com**](https://vcfirmsdirectory.com/) → Free-to-browse directory of VC firms in 65 countries, built from public registers and firm websites.
