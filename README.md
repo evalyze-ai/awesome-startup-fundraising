@@ -235,6 +235,8 @@ Programs that invest in very early teams and help them raise their first rounds.
 
 - [**Creative Destruction Lab**](https://creativedestructionlab.com/) → Nonprofit, objectives-based program for seed-stage science and technology startups, founded at the University of Toronto.
 
+- [**Creditable**](https://creditable.vc/apply) → Offers a funded AI plan and private network to early builders through a proposed 7% equity partnership.
+
 - [**Entrepreneurs First**](https://www.joinef.com/) → Talent investor that backs individuals before they have a cofounder or an idea.
 
 - [**Founder Institute**](https://fi.co/) → Part-time pre-seed accelerator with chapters worldwide; founders pay an entrance fee.
