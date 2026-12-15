@@ -199,6 +199,8 @@ Tools for keeping investors informed and your ownership records clean.
 
 - [**Carta**](https://carta.com/) → Cap table and equity management, with a free plan for early-stage companies.
 
+- [**FounderSync**](https://foundersync.io/) → FounderSync (foundersync.io): cap table for shares, options and SAFEs, cofounder agreements and contribution tracking.
+
 - [**Visible**](https://visible.vc/) → Investor update emails, fundraising pipelines, deck sharing, and data rooms, with a free Starter plan.
 
 ---
