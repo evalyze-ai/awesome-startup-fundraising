@@ -295,6 +295,8 @@ Free, recurring reports on venture activity, valuations, and round sizes.
 
 - [**PitchBook-NVCA Venture Monitor**](https://nvca.org/pitchbook-nvca-venture-monitor/) → Quarterly report on US venture deal, fundraising, and exit activity.
 
+- [**StartupFundingTracker**](https://startupfundingtracker.com/) → Daily US startup funding rounds parsed from SEC EDGAR Form D filings, with free web search and API/MCP tier.
+
 ---
 
 ## Founder Education & Guides
