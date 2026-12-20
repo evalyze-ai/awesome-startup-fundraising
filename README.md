@@ -293,6 +293,8 @@ Free, recurring reports on venture activity, valuations, and round sizes.
 
 - [**CVCA Market Reports (Canada)**](https://www.cvca.ca/insights/market-reports/) → Quarterly overviews of Canadian venture capital and private equity activity.
 
+- [**FundedThisWeek**](https://fundedthisweek.com/) → Daily U.S. SEC EDGAR Form D operating startup raises with pooled fund noise stripped, verified domains, and capital deltas.
+
 - [**PitchBook-NVCA Venture Monitor**](https://nvca.org/pitchbook-nvca-venture-monitor/) → Quarterly report on US venture deal, fundraising, and exit activity.
 
 ---
