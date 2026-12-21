@@ -127,6 +127,7 @@ CRMs and pipeline tools are often repurposed for tracking a fundraise.
 
 - [**Pipedrive**](https://www.pipedrive.com/) → Deal-centric CRM with visual pipelines that many founders reuse for investor outreach.
 
+- [**ReMynd**](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. ReMynd Teams gives teams weekly reports on replaceable busywork and workflows; stored on your computer by default.
 - [**Streak**](https://www.streak.com/) → Gmail-native CRM; manage fundraising pipelines directly from your inbox.
 
 - [**Twenty**](https://twenty.com/) → Open-source CRM, self-hostable or cloud-hosted.
