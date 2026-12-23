@@ -199,6 +199,8 @@ Tools for keeping investors informed and your ownership records clean.
 
 - [**Carta**](https://carta.com/) → Cap table and equity management, with a free plan for early-stage companies.
 
+- [**K-38 Cap Table Template**](https://k38consulting.com/cap-table-template/) → Free Excel cap table with post-money SAFE conversion and priced-round modeling.
+
 - [**Visible**](https://visible.vc/) → Investor update emails, fundraising pipelines, deck sharing, and data rooms, with a free Starter plan.
 
 ---
