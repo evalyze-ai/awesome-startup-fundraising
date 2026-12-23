@@ -119,6 +119,8 @@ CRMs and pipeline tools are often repurposed for tracking a fundraise.
 
 - [**Close**](https://close.com/) → Sales CRM with built-in calling, email, and sequences some founders use for investor outbound.
 
+- [**CRM for Agents**](https://crmforagents.ai/) → AI-native CRM built for autonomous agents and founders managing pipelines and outreach workflows.
+
 - [**Evalyze for Investors**](https://www.evalyze.ai/investors?utm_source=github&utm_medium=awesome_list&utm_campaign=startup_fundraising_resources) → AI due diligence and deal screening for VCs, with scoring, risk flags, and CRM and data room integrations.
 
 - [**folk**](https://www.folk.app/) → Lightweight CRM for contacts and pipelines, with LinkedIn, Gmail, and Outlook integrations.
