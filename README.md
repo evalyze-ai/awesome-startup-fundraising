@@ -85,6 +85,8 @@ Platforms for finding, qualifying, and prioritising investors.
 
 - [**Visible Connect**](https://visible.vc/connect/) → Free investor database from Visible, searchable by stage, sector, and check size.
 
+- [**Who Will Fund**](https://whowillfund.me/) → Matches startups with VC funds, accelerators, grants and fellowships by stage, sector and country.
+
 **Guides:**
 
 - [How to Build an Investor List Based on Your Startup (Evalyze)](https://www.evalyze.ai/blog/how-to-build-an-investor-list?utm_source=github&utm_medium=awesome_list&utm_campaign=startup_fundraising_resources)
